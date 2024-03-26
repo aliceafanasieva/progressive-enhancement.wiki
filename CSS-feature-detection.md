@@ -14,6 +14,16 @@ Z-index wordt in alle browsers ondersteund.
 
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/d7eae7bd-a703-4e4c-96c5-6306b674414d">
 
+### Alternatieven   
+
+**Contain: paint - Content cropping**
+
+`contain: paint` laat de onderliggende elementen van child-element niet buiten de grenzen van parent-element weergeven.
+Het blijkt dat dit attribuut in tegenstelling tot attribuut `overflow: hidden` niet wordt ondersteund door oudere versies van sommige browsers.
+
+<img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/29664136-60c4-4e11-846b-c804264754e8">
+
+
 ### 3. Transition
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/b477d058-783a-4eec-9166-8cd60019a578">
 
@@ -24,4 +34,7 @@ Z-index wordt in alle browsers ondersteund.
 
 ### 5. HTML element: button
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/057f382c-c5d1-45b3-bf9c-66072d690d70">
+
+### Conclusie 
+De enige browser die 
 
