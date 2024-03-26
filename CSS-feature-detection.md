@@ -1,6 +1,4 @@
 
-#  CSS feature detection
-
 IN een groepje van 4 gingen we m.b.v. https://caniuse.com/ testen wat voor CSS en HTML features in een browser worden ondersteund. 
 
 ### CSS
