@@ -4,13 +4,15 @@ IN een groepje gingen we m.b.v. https://caniuse.com/ testen wat voor CSS en HTML
 ### CSS
 
 ### 1. Z-index
-Z-index is een property dat specificeert de stapelvolgorde van een element. Een element met een grotere stapelvolgorde staat altijd vóór een element met een lagere stapelvolgorde.
-
+Z-index wordt gebruik bij positionering van een element. Een element met een grotere stapelvolgorde staat altijd vóór een element met een lagere stapelvolgorde. 
+Het wel altijd het beste om de natuurlijke volgorde van de elementen te behouden om code eenvoudig te houden en zo min mogelijk aanpassen van buitenaf om het niet te verwarend maken. 
 Z-index wordt in alle browsers ondersteund.
 
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/059fdcb2-1ba2-49d5-8e79-63e066abc4b1">
 
 ### Alternatieven  
+
+
   
 ### 2. Overflow : hidden
 
