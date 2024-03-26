@@ -40,5 +40,5 @@ Het blijkt dat dit attribuut in tegenstelling tot attribuut `overflow: hidden` n
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/057f382c-c5d1-45b3-bf9c-66072d690d70">
 
 ### Conclusie 
-De enige browser die 
+De enige browser die meestal problemen kan hebben met displaying
 
