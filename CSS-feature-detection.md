@@ -14,10 +14,6 @@ Z-index wordt in alle browsers ondersteund.
 
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/d7eae7bd-a703-4e4c-96c5-6306b674414d">
 
-In tegenstelling tot overflow:hidden werkt zijn alternatief, : 
-<img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/c659d337-0bee-4387-b8a1-25b52fa2a3b2">
-
-
 ### 3. Transition
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/b477d058-783a-4eec-9166-8cd60019a578">
 
