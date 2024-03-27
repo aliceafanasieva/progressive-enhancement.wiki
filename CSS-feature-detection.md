@@ -40,10 +40,25 @@ Er is wel een risico bij het gebruiken van transitions, dat op de geavanceerde a
 ### HTML
 
 ### 4. Email, telephone & URL input types
-<img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/b869a4f2-f21f-47fe-8df3-f9415ebabfc3">
+
+![image](https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/9d76414e-c815-4b2b-a825-7a48b5545ebc)
+ 
+### Input
+Dit html element word ondersteund door de vrijwel alle browsers. Voor sommige browser is er geen informatie, zoals bij opera mini, uc browsers for mini, QQ Browser, Baidu Browser en KaiOS.
+
+Waar rekening mee gehouden moet worden is dat de input in een formulier moet zitten met een action attribute.
+
+### Search
+Dit is de andere optie deze word minder goed ondersteund door de browsers dus het is aan te raden om input type "search" te gebruiken.
+
+![image](https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/2fcb7cc8-d0da-4e45-9bc1-a36baec6dec0)
 
 ### 5. HTML element: button
-<img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/057f382c-c5d1-45b3-bf9c-66072d690d70">
+
+De button word bij elke browser ondersteund behalve bij andere internet explorer versies maar daar is geen update meer van
+
+Een andere optie om een button te maken is door een tag te gebruiken en die om te laten stijlen naar een button
+
 
 ### Conclusie 
 De enige browser die meestal problemen kan hebben met displaying
