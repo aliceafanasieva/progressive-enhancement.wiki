@@ -59,6 +59,11 @@ De button word bij elke browser ondersteund behalve bij andere internet explorer
 
 Een andere optie om een button te maken is door een tag te gebruiken en die om te laten stijlen naar een button
 
+![image](https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/3cd17e96-7cd9-4153-a20b-7b5bfa3fbc6d)
+
+![image](https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/eecbd301-ee53-4f79-80b1-9d78239b3b1c)
+
+![image](https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/2a587568-76b7-457a-b9fd-3facb75acfaf)
 
 ### Conclusie 
 De enige browser die meestal problemen kan hebben met displaying
