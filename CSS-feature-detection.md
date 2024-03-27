@@ -64,7 +64,3 @@ Een andere optie om een button te maken is door een tag te gebruiken en die om t
 ![image](https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/eecbd301-ee53-4f79-80b1-9d78239b3b1c)
 
 ![image](https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/2a587568-76b7-457a-b9fd-3facb75acfaf)
-
-### Conclusie 
-De enige browser die meestal problemen kan hebben met displaying
-
