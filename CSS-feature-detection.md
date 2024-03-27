@@ -26,10 +26,16 @@ Het blijkt dat dit attribuut in tegenstelling tot attribuut `overflow: hidden` n
 
 
 ### 3. Transition
+CSS-transitions zijn een manier om animaties aan elementen toe te voegen, door de waarde van een CSS-eigenschap te wijzigen voor een ingestelde tijd.
+
+Het resultaat van can I use is wel positief en vrijwel alle browsers ondersteunen transitions. 
 <img width="1340" alt="image" src="https://github.com/aliceafanasieva/progressive-enhancement/assets/66431299/b477d058-783a-4eec-9166-8cd60019a578">
 
-### Alternatieven
+### Risico's
+Er is wel een risico bij het gebruiken van transitions, dat op de geavanceerde apparaten ze er waarschijnlijk goed uitzien, ongeacht de eigenschappen waarnaar wordt overgegaan, maar dan op meer beperkte apparaten, mobiele telefoons en tablets zal de gebruikerservaring er echter veel slechter uitzien.
 
+### Alternatieven
+`opacity` en `transform (translate, scale, rotate)` kunnen als alternatief worden gebruikt voor transitions. 
 
 ### HTML
 
