@@ -39,6 +39,7 @@ Test deze HTML versie op verschillende browsers en devices.
 Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en @supports.   
 Test deze “enhanced” versie op verschillende browsers en devices.  
 
+ik ga `:focus` gebruiken hier
  
 Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection.   
 Test deze “enhanced” versie(s) op verschillende browsers en devices.   
